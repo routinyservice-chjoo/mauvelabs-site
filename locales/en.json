@@ -104,7 +104,7 @@
   "sup_q_restore": "I got a new phone. How do I get Premium back?",
   "sup_a_restore": "Install DailyCumulus, open the Premium screen, and tap <b>Restore purchases</b>. Make sure you're using the same Apple ID or Google account you paid with. If you were signed in before, sign in with the same account to bring back your cloud backup too.",
   "sup_q_refund": "Can I get a refund?",
-  "sup_a_refund": "Payments go through the App Store or Google Play, so refunds are handled there: Apple at <a href=\"https://reportaproblem.apple.com\">reportaproblem.apple.com</a>, Google from your Google Play order history. If you were charged twice or something went wrong on our side, email us. Details are in our <a href=\"https://apps.mauvelabsinc.com/dailycumulus/terms.html\">Terms</a>.",
+  "sup_a_refund": "Payments go through the App Store or Google Play, so refund requests go there too. For Apple, visit <a href=\"https://reportaproblem.apple.com\">reportaproblem.apple.com</a>; for Google, go to your Google Play order history. If you were charged twice or something went wrong on our side, email us. If you live in South Korea, you also have the right under Korean law to cancel your purchase within 7 days. See Section 26 (Korea) of our <a href=\"https://apps.mauvelabsinc.com/dailycumulus/terms.html\">Terms</a> for the conditions.",
   "sup_q_delete": "How do I delete my account?",
   "sup_a_delete": "In the app, go to Profile › Settings › <b>Delete account</b>. You can also <a href=\"https://apps.mauvelabsinc.com/dailycumulus/account-deletion.html\">request deletion here</a>.",
   "sup_q_privacy": "Where are my entries stored?",

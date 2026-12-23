@@ -6,6 +6,55 @@
     <description>DailyCumulusからのお知らせと、アプリのアップデート情報です。</description>
     <language>ja</language>
     <item>
+      <title>バージョン1.2.3：プレミアムのお支払い案内を改善</title>
+      <link>https://mauvelabsinc.com/ja/notes/#v1.2.3</link>
+      <description>&lt;ul&gt;&lt;li&gt;プレミアムのお支払いが完了していないときは、終了や解約のお知らせではなく、お支払い方法の更新についてのご案内が表示されるようになりました。&lt;/li&gt;&lt;li&gt;月額プランをご利用中の方に「年額プラン」と表示されていた問題を修正しました。&lt;/li&gt;&lt;li&gt;iPhone・iPadで、ロック中にアプリがバックグラウンドで起動したとき、ログアウトしたように表示されることがある問題を修正しました。&lt;/li&gt;&lt;/ul&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0900</pubDate>
+      <guid>https://mauvelabsinc.com/ja/notes/#v1.2.3</guid>
+    </item>
+    <item>
+      <title>バージョン1.2.2：ログイン時の同意画面を改善</title>
+      <link>https://mauvelabsinc.com/ja/notes/#v1.2.2</link>
+      <description>&lt;ul&gt;&lt;li&gt;ログイン時の同意画面で、必須項目にチェックを入れずに「同意して続ける」を押したとき、案内が表示されるようになりました。&lt;/li&gt;&lt;li&gt;小さい画面でも、同意画面のボタンが隠れないようになりました。&lt;/li&gt;&lt;li&gt;エラーレポートと匿名の利用統計に含まれる情報を減らしました。&lt;/li&gt;&lt;/ul&gt;</description>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0900</pubDate>
+      <guid>https://mauvelabsinc.com/ja/notes/#v1.2.2</guid>
+    </item>
+    <item>
+      <title>バージョン1.2.1：3Dの花と庭の表示が速くなりました</title>
+      <link>https://mauvelabsinc.com/ja/notes/#v1.2.1</link>
+      <description>&lt;ul&gt;&lt;li&gt;今月の花と今年の庭の3D画面が、前よりすばやく開くようになりました。&lt;/li&gt;&lt;li&gt;少し時間がかかるときは、画面の真ん中に読み込みマークが出ます。&lt;/li&gt;&lt;li&gt;庭のチョウが花に重なりにくくなり、飛び方やとまる花が毎回変わるようになりました。&lt;/li&gt;&lt;li&gt;「ナイトガーデン」テーマではチョウが出なくなり、ホタルだけがやさしく光りながら舞うようになりました。&lt;/li&gt;&lt;li&gt;アプリのダウンロードサイズを小さくしました。&lt;/li&gt;&lt;li&gt;「モングルと遊ぶ」画面のモングルを、今のデザインに合わせて描き直しました。&lt;/li&gt;&lt;/ul&gt;</description>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0900</pubDate>
+      <guid>https://mauvelabsinc.com/ja/notes/#v1.2.1</guid>
+    </item>
+    <item>
+      <title>バージョン1.2.0：新しいデザイン、3Dの花と庭、新しいウィジェット</title>
+      <link>https://mauvelabsinc.com/ja/notes/#v1.2.0</link>
+      <description>&lt;ul&gt;&lt;li&gt;ホーム・記録・ガーデン（旧「ギャラリー」）・統計・マイページ・設定の画面が、すっきりした新しいデザインになりました。&lt;/li&gt;&lt;li&gt;今月の花とガーデンが3Dで咲くようになり、ホーム画面用ウィジェット「モングルの庭」も追加しました。&lt;/li&gt;&lt;li&gt;プレミアムテーマ（ライラックの夕暮れ・セージ・朝の空・桜）が、よりやわらかなデザインになりました。&lt;/li&gt;&lt;li&gt;リマインダーにモングルのイラストが付き、メッセージも新しくなりました。&lt;/li&gt;&lt;li&gt;ログイン中の方は、「設定」&gt;「広告・宣伝メール」からメールの受信をオンにできます。&lt;/li&gt;&lt;li&gt;広告の表示中にアプリが終了した場合、保存完了のメッセージが表示されないことがある問題を修正しました。なお、記録は正しく保存されていました。&lt;/li&gt;&lt;/ul&gt;</description>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0900</pubDate>
+      <guid>https://mauvelabsinc.com/ja/notes/#v1.2.0</guid>
+    </item>
+    <item>
+      <title>バージョン1.1.18：ホームに無料トライアルのカード、モングルのひとこと</title>
+      <link>https://mauvelabsinc.com/ja/notes/#v1.1.18</link>
+      <description>&lt;ul&gt;&lt;li&gt;12月14日から、無料で見られる統計は直近7日間の気分グラフのみになります。そのほかはプレミアム限定です。&lt;/li&gt;&lt;li&gt;無料トライアル中は、ホームのカードに残りの日数と、今日試せる機能がひとつ表示されます。&lt;/li&gt;&lt;li&gt;プレミアムを始めると、見ていた画面にそのまま戻ります。&lt;/li&gt;&lt;li&gt;プレミアムの案内画面が、タップした機能に合わせた内容になりました。&lt;/li&gt;&lt;li&gt;12月26日から、ホームで「2026年の気分レポート」が「1か月前の今日」より先に表示されます。&lt;/li&gt;&lt;li&gt;記録を保存すると、モングルが出てきてひとこと声をかけてくれます。&lt;/li&gt;&lt;/ul&gt;</description>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0900</pubDate>
+      <guid>https://mauvelabsinc.com/ja/notes/#v1.1.18</guid>
+    </item>
+    <item>
+      <title>プライバシーポリシー改定のお知らせ</title>
+      <link>https://mauvelabsinc.com/ja/news/#news-2026-12-01</link>
+      <description>&lt;p&gt;2026年12月1日掲載・2026年12月9日施行・利用統計にイベントの種類を3つ追加・記録の中身やアカウント情報は含みません&lt;/p&gt;</description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0900</pubDate>
+      <guid>https://mauvelabsinc.com/ja/news/#news-2026-12-01</guid>
+    </item>
+    <item>
+      <title>2026年12月14日から、一部の統計はプレミアム限定になります（利用規約の改定）</title>
+      <link>https://mauvelabsinc.com/ja/news/#news-2026-11-30</link>
+      <description>&lt;p&gt;2026年11月30日掲載・2026年12月14日施行・7日の気分グラフとカレンダーは引き続き無料・記録が消えたり、見られなくなったりすることはありません・お知らせの時期の変更は2026年12月30日施行&lt;/p&gt;</description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0900</pubDate>
+      <guid>https://mauvelabsinc.com/ja/news/#news-2026-11-30</guid>
+    </item>
+    <item>
       <title>2026年12月11日から、無料プランでGoogleの広告を表示します（プライバシーポリシー・利用規約の改定）</title>
       <link>https://mauvelabsinc.com/ja/news/#news-2026-11-10</link>
       <description>&lt;p&gt;2026年11月10日掲載・2026年12月11日施行・パーソナライズされない広告・記録は広告に使いません・プレミアムでは広告は表示されません&lt;/p&gt;</description>

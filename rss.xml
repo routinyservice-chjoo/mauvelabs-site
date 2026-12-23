@@ -6,6 +6,55 @@
     <description>Announcements and app updates from the DailyCumulus team.</description>
     <language>en</language>
     <item>
+      <title>Version 1.2.3: clearer help when a Premium payment doesn't go through</title>
+      <link>https://mauvelabsinc.com/notes/#v1.2.3</link>
+      <description>&lt;ul&gt;&lt;li&gt;If your Premium payment hasn't gone through yet, you'll now see how to update your payment method instead of a message saying your subscription is ending or canceled.&lt;/li&gt;&lt;li&gt;Fixed a message that showed "yearly plan" to monthly subscribers.&lt;/li&gt;&lt;li&gt;On iPhone and iPad, fixed an issue that could make it look like you were signed out if the app opened in the background while your device was locked.&lt;/li&gt;&lt;/ul&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0900</pubDate>
+      <guid>https://mauvelabsinc.com/notes/#v1.2.3</guid>
+    </item>
+    <item>
+      <title>Version 1.2.2: fixes to the sign-in consent screen</title>
+      <link>https://mauvelabsinc.com/notes/#v1.2.2</link>
+      <description>&lt;ul&gt;&lt;li&gt;If you tap "Agree and continue" before selecting the required items on the sign-in consent screen, you'll now see a reminder to select them.&lt;/li&gt;&lt;li&gt;On smaller screens, the buttons on the consent screen no longer get cut off.&lt;/li&gt;&lt;li&gt;Error reports and anonymous usage stats now include less information.&lt;/li&gt;&lt;/ul&gt;</description>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0900</pubDate>
+      <guid>https://mauvelabsinc.com/notes/#v1.2.2</guid>
+    </item>
+    <item>
+      <title>Version 1.2.1: your 3D flower and garden open faster</title>
+      <link>https://mauvelabsinc.com/notes/#v1.2.1</link>
+      <description>&lt;ul&gt;&lt;li&gt;This month's 3D flower and your yearly garden now open faster.&lt;/li&gt;&lt;li&gt;If they take a moment, you'll see a spinner while they load.&lt;/li&gt;&lt;li&gt;Butterflies in your garden overlap the flowers less often and flutter around more freely, taking a different path each time.&lt;/li&gt;&lt;li&gt;In the Night garden theme, only fireflies drift through your garden now, glowing softly.&lt;/li&gt;&lt;li&gt;The app is now a smaller download.&lt;/li&gt;&lt;li&gt;Mongle on the Play with Mongle screen has been redrawn to match their latest look.&lt;/li&gt;&lt;/ul&gt;</description>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0900</pubDate>
+      <guid>https://mauvelabsinc.com/notes/#v1.2.1</guid>
+    </item>
+    <item>
+      <title>Version 1.2.0: a fresh new look, a 3D flower and garden, and a new widget</title>
+      <link>https://mauvelabsinc.com/notes/#v1.2.0</link>
+      <description>&lt;ul&gt;&lt;li&gt;Home, Entries, Garden (formerly My Art), Stats, Profile, and Settings have a cleaner look.&lt;/li&gt;&lt;li&gt;This month's flower and your garden now bloom in 3D, plus a new Mongle's Garden widget.&lt;/li&gt;&lt;li&gt;Premium themes (Lilac dusk, Sage, Morning sky, Cherry blossom) have a softer new look.&lt;/li&gt;&lt;li&gt;Reminders have new wording and a Mongle picture.&lt;/li&gt;&lt;li&gt;If you're signed in, you can turn on Promotional emails in Settings.&lt;/li&gt;&lt;li&gt;Fixed a bug where the save confirmation didn't show if the app closed during an ad. Your entry was still saved.&lt;/li&gt;&lt;/ul&gt;</description>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0900</pubDate>
+      <guid>https://mauvelabsinc.com/notes/#v1.2.0</guid>
+    </item>
+    <item>
+      <title>Version 1.1.18: a free trial card on Home and little messages from Mongle</title>
+      <link>https://mauvelabsinc.com/notes/#v1.1.18</link>
+      <description>&lt;ul&gt;&lt;li&gt;Starting Dec 14, the 7-day mood chart stays free and all other stats move to Premium.&lt;/li&gt;&lt;li&gt;During your free trial, a card on the Home screen shows the days left and one feature to try today.&lt;/li&gt;&lt;li&gt;After you start Premium, you go right back to the screen you were on.&lt;/li&gt;&lt;li&gt;The Premium screen now highlights the feature you tapped to get there.&lt;/li&gt;&lt;li&gt;From Dec 26, "Your 2026 in Mood" shows up on the Home screen ahead of "A month ago today."&lt;/li&gt;&lt;li&gt;Mongle now pops up with a little message when you save an entry.&lt;/li&gt;&lt;/ul&gt;</description>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0900</pubDate>
+      <guid>https://mauvelabsinc.com/notes/#v1.1.18</guid>
+    </item>
+    <item>
+      <title>Update to our Privacy Policy</title>
+      <link>https://mauvelabsinc.com/news/#news-2026-12-01</link>
+      <description>&lt;p&gt;Posted Dec 1, 2026 · Effective Dec 9, 2026 · Adds three event types to anonymous usage stats · Your entries and account info aren&amp;#x27;t included&lt;/p&gt;</description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0900</pubDate>
+      <guid>https://mauvelabsinc.com/news/#news-2026-12-01</guid>
+    </item>
+    <item>
+      <title>Terms of Service update: some stats become Premium-only starting December 14, 2026</title>
+      <link>https://mauvelabsinc.com/news/#news-2026-11-30</link>
+      <description>&lt;p&gt;Posted Nov 30, 2026 · Effective Dec 14, 2026 · The 7-day mood chart and calendar stay free · Your entries aren&amp;#x27;t deleted or locked · The notice-period change takes effect Dec 30, 2026&lt;/p&gt;</description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0900</pubDate>
+      <guid>https://mauvelabsinc.com/news/#news-2026-11-30</guid>
+    </item>
+    <item>
       <title>Google ads on the free plan from December 11, 2026 — Privacy Policy and Terms update</title>
       <link>https://mauvelabsinc.com/news/#news-2026-11-10</link>
       <description>&lt;p&gt;Posted Nov 10, 2026 · Effective Dec 11, 2026 · Not personalized · Your entries aren&amp;#x27;t used for ads · Premium doesn&amp;#x27;t include ads&lt;/p&gt;</description>

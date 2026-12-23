@@ -357,6 +357,14 @@
   "news_tag_update": "업데이트",
   "news_entries": [
     {
+      "date": "2026-12-24",
+      "date_label": "2026.12.24",
+      "tag": "notice",
+      "title": "이용약관·개인정보처리방침 개정 안내",
+      "href": "https://apps.mauvelabsinc.com/dailycumulus/ko/privacy.html",
+      "sub": "2026년 12월 24일 공고 · 2027년 1월 2일 시행 · 로그인 수단을 Google·Apple로 정리 · 로그인 보안 기록(90일 보관) 항목 추가 · 이용자의 권리·요금·환불 기준은 변경되지 않음 · 이용약관은 앱 설정과 약관 페이지에서 확인"
+    },
+    {
       "date": "2026-12-23",
       "date_label": "2026.12.23",
       "tag": "update",

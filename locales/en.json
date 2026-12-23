@@ -357,6 +357,14 @@
   "news_tag_update": "Update",
   "news_entries": [
     {
+      "date": "2026-12-24",
+      "date_label": "Dec 24, 2026",
+      "tag": "notice",
+      "title": "Updates to our Terms of Service and Privacy Policy",
+      "href": "https://apps.mauvelabsinc.com/dailycumulus/privacy.html",
+      "sub": "Posted Dec 24, 2026 · Effective Jan 2, 2027 · Sign-in options now listed as Google and Apple · Adds a sign-in security log (kept for 90 days) · Your rights, prices, and refund terms stay the same · View the Terms of Service in the app's Settings or on our Terms page"
+    },
+    {
       "date": "2026-12-23",
       "date_label": "Dec 23, 2026",
       "tag": "update",

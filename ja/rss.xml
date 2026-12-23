@@ -6,6 +6,13 @@
     <description>DailyCumulusからのお知らせと、アプリのアップデート情報です。</description>
     <language>ja</language>
     <item>
+      <title>利用規約・プライバシーポリシー改定のお知らせ</title>
+      <link>https://mauvelabsinc.com/ja/news/#news-2026-12-24</link>
+      <description>&lt;p&gt;2026年12月24日掲載・2027年1月2日施行・ログイン方法の記載を Google・Apple に整理・「ログインのセキュリティ記録」（90日保管）の項目を追加・利用者の権利、料金、返金の条件に変更なし・利用規約はアプリの「設定」と利用規約ページで確認できます&lt;/p&gt;</description>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0900</pubDate>
+      <guid>https://mauvelabsinc.com/ja/news/#news-2026-12-24</guid>
+    </item>
+    <item>
       <title>バージョン1.2.3：プレミアムのお支払い案内を改善</title>
       <link>https://mauvelabsinc.com/ja/notes/#v1.2.3</link>
       <description>&lt;ul&gt;&lt;li&gt;プレミアムのお支払いが完了していないときは、終了や解約のお知らせではなく、お支払い方法の更新についてのご案内が表示されるようになりました。&lt;/li&gt;&lt;li&gt;月額プランをご利用中の方に「年額プラン」と表示されていた問題を修正しました。&lt;/li&gt;&lt;li&gt;iPhone・iPadで、ロック中にアプリがバックグラウンドで起動したとき、ログアウトしたように表示されることがある問題を修正しました。&lt;/li&gt;&lt;/ul&gt;</description>

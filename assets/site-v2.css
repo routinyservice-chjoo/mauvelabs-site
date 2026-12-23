@@ -178,7 +178,7 @@ h3 { font-size: 22px; margin: 18px 0 6px; }
 .new-shot { width: auto; max-width: 100%; padding: 9px 9px 24px; }
 .new-shot img { display: block; width: 100%; height: auto; border-radius: 12px; }
 .new-shot .tape { width: 72px; height: 22px; top: -11px; }
-.new-play { grid-column: 2; grid-row: 1 / span 2; }
+.new-tall { grid-column: 2; grid-row: 1; }
 
 /* 마무리 */
 .cta { text-align: center; padding-top: 30px; padding-bottom: 80px; display: flex; flex-direction: column; align-items: center; }
@@ -214,14 +214,11 @@ footer nav a { color: var(--ink-soft); }
   .hide-sm { display: none; }
 }
 
-/* 몽글이 애니메이션 자리 — 멈춘 그림과 같은 자리·크기에 겹쳐 그린다 */
+/* 몽글이 — 앱 통일 2판 정지 그림(329×200 · 2026-12-23 옛 Lottie 내림) */
 .mongle { position: relative; display: inline-block; }
 .mongle img { display: block; }
-.mongle .mongle-anim { display: none; width: 100%; aspect-ratio: 741 / 604; pointer-events: none; }
-.mongle.is-anim .mongle-anim { display: block; }
-.mongle.is-anim img { display: none; }
 .cta-mongle { width: 180px; }
-.mongle.is-anim.float { animation: none; }
+.cta-mongle img { width: 100%; }
 .mood-row .mongle { width: 110px; margin-bottom: 10px; }
 .mood-row .mongle img { width: 100%; margin: 0; }
 .float.mongle img { width: 100%; }

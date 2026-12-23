@@ -104,7 +104,7 @@
   "sup_q_restore": "スマホを買い替えたとき、<wbr>プレミアムを<wbr>引き継ぐには？",
   "sup_a_restore": "DailyCumulusをインストールして、プレミアム画面の「<b>購入を復元</b>」をタップしてください。スマホ本体は、購入したときと同じApple ID／Googleアカウントでサインインしておいてください。以前ログインして使っていた場合は、同じアカウントでログインすると、クラウドにバックアップした記録も復元できます。",
   "sup_q_refund": "返金はできますか？",
-  "sup_a_refund": "お支払いはApp Store・Google Playを通して行われるため、返金のお手続きもApple・Googleで行います。Appleは<a href=\"https://reportaproblem.apple.com\">reportaproblem.apple.com</a>、GoogleはGoogle Playの購入履歴から申請できます。二重に請求された場合や、こちら側で問題があった場合は、メールでご連絡ください。くわしくは<a href=\"https://apps.mauvelabsinc.com/dailycumulus/ja/terms.html\">利用規約</a>をご覧ください。",
+  "sup_a_refund": "お支払いはApp Store・Google Playで行われるため、返金のご依頼もそれぞれのストアへお願いします。Appleは<a href=\"https://reportaproblem.apple.com\">reportaproblem.apple.com</a>から、GoogleはGoogle Playの購入履歴から申請できます。二重に請求された場合や、当社側の問題でご利用いただけなかった場合は、メールでご連絡ください。韓国にお住まいの方は、購入から7日以内であれば申込みの撤回もできます。条件については、<a href=\"https://apps.mauvelabsinc.com/dailycumulus/ja/terms.html\">利用規約</a>の第26条「韓国」をご覧ください。",
   "sup_q_delete": "アカウントを削除するには？",
   "sup_a_delete": "アプリの「マイページ」>「設定」>「<b>アカウントを削除</b>」から削除できます。<a href=\"https://apps.mauvelabsinc.com/dailycumulus/ja/account-deletion.html\">こちらのページ</a>から削除を依頼することもできます。",
   "sup_q_privacy": "記録はどこに保存されますか？",

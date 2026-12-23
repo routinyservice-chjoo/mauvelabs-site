@@ -6,6 +6,13 @@
     <description>Announcements and app updates from the DailyCumulus team.</description>
     <language>en</language>
     <item>
+      <title>Updates to our Terms of Service and Privacy Policy</title>
+      <link>https://mauvelabsinc.com/news/#news-2026-12-23-2</link>
+      <description>&lt;p&gt;Posted Dec 23, 2026 · Effective Jan 2, 2027 · Sign-in options now listed as Google and Apple · Adds a sign-in security log (kept for 90 days) · Your rights, prices, and refund terms stay the same · View the Terms of Service in the app&amp;#x27;s Settings or on our Terms page&lt;/p&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0900</pubDate>
+      <guid>https://mauvelabsinc.com/news/#news-2026-12-23-2</guid>
+    </item>
+    <item>
       <title>Version 1.2.3: clearer help when a Premium payment doesn't go through</title>
       <link>https://mauvelabsinc.com/notes/#v1.2.3</link>
       <description>&lt;ul&gt;&lt;li&gt;If your Premium payment hasn't gone through yet, you'll now see how to update your payment method instead of a message saying your subscription is ending or canceled.&lt;/li&gt;&lt;li&gt;Fixed a message that showed "yearly plan" to monthly subscribers.&lt;/li&gt;&lt;li&gt;On iPhone and iPad, fixed an issue that could make it look like you were signed out if the app opened in the background while your device was locked.&lt;/li&gt;&lt;/ul&gt;</description>

@@ -14,17 +14,17 @@
   "health_data_url": "https://apps.mauvelabsinc.com/dailycumulus/health-data.html",
   "terms_url": "https://apps.mauvelabsinc.com/dailycumulus/terms.html",
   "meta_title": "DailyCumulus: Mood Diary | Mauve Labs",
-  "meta_description": "A cute mood diary from Mauve Labs. Tap Mongle the cloud, pick a mood, save.",
+  "meta_description": "DailyCumulus is a cute mood diary from Mauve Labs, starring Mongle the cloud. Pick a mood, tap save.",
   "og_site_name": "DailyCumulus by Mauve Labs",
   "og_title": "A little diary for how you're feeling",
-  "og_description": "Tap Mongle, pick a mood, done. No pressure.",
+  "og_description": "Pick a mood, tap save, done. No pressure.",
   "brand": "DailyCumulus",
   "nav_how": "How it works",
   "nav_privacy": "Privacy",
   "nav_notes": "Release notes",
   "hero_sticker": "a tiny mood diary",
   "hero_title": "A little diary for how you're <em>actually</em> feeling.",
-  "hero_lede": "Tap Mongle, pick how you feel, and that's it. Want to say more? Add a note or a photo. No pressure.",
+  "hero_lede": "Pick how you feel, tap save, and that's it. Want to say more? Add a note or a photo. No pressure.",
   "hero_fine": "Free to download · iPhone and Android<br>App languages: English, Korean, and Japanese<br>Available in the US, South&nbsp;Korea, Japan, Australia, New&nbsp;Zealand, and Singapore",
   "badge_apple_alt": "Download on the App Store",
   "badge_google_alt": "Get it on Google Play",
@@ -57,9 +57,9 @@
   "promise_1": "Your data isn't for sale.",
   "promise_1_line": "We don't use your entries for analytics or AI training.",
   "promise_2": "It lives on your phone.",
-  "promise_2_line": "Save a backup file anytime, for free. Premium also keeps a copy in the cloud.",
-  "promise_3": "Cloud backups are protected.",
-  "promise_3_line": "They're sent over an encrypted connection and tied to your account.",
+  "promise_2_line": "Save a backup file anytime, for free. With Premium, you can sign in and keep a copy in the cloud too.",
+  "promise_3": "Cloud backups are encrypted when they're sent.",
+  "promise_3_line": "Once uploaded, they're stored with your account.",
   "privacy_link": "Read our privacy policy",
   "new_sticker": "what's inside",
   "new_title": "Your mood, right on your Home Screen.",
@@ -73,7 +73,7 @@
   "new_4_title": "Your own feelings and activities",
   "new_4_body": "Add the ones that fit your life.",
   "new_5_title": "Play with Mongle",
-  "new_5_body": "On the Home tab, tap the finger icon next to Mongle to squish and stretch it in 3D.",
+  "new_5_body": "On the Home tab, tap Play with Mongle to poke, drag, and stretch a 3D Mongle.",
   "new_6_title": "Aurora widget",
   "new_6_body": "See this month's mood colors as an aurora on your Home Screen. It comes in small and medium sizes.",
   "new_link": "See all updates",
@@ -97,13 +97,13 @@
   "sup_q_cancel": "How do I cancel my subscription?",
   "sup_a_cancel": "Subscriptions are managed by Apple or Google. <b>iPhone:</b> Settings › your name › Subscriptions › DailyCumulus. <b>Android:</b> Google Play Store › your profile › Payments &amp; subscriptions › Subscriptions. Deleting the app or your account doesn't cancel it.",
   "sup_q_restore": "I got a new phone. How do I get Premium back?",
-  "sup_a_restore": "Install DailyCumulus, sign in with the same account, then open Premium and tap <b>Restore purchases</b>. Use the same Apple ID or Google account you paid with.",
+  "sup_a_restore": "Install DailyCumulus, open the Premium screen, and tap <b>Restore purchases</b>. Make sure you're using the same Apple ID or Google account you paid with. If you were signed in before, sign in with the same account to bring back your cloud backup too.",
   "sup_q_refund": "Can I get a refund?",
   "sup_a_refund": "Payments go through the App Store or Google Play, so refunds are handled there: Apple at <a href=\"https://reportaproblem.apple.com\">reportaproblem.apple.com</a>, Google from your Google Play order history. If you were charged twice or something went wrong on our side, email us. Details are in our <a href=\"https://apps.mauvelabsinc.com/dailycumulus/terms.html\">Terms</a>.",
   "sup_q_delete": "How do I delete my account?",
   "sup_a_delete": "In the app, go to Profile › Settings › <b>Delete account</b>. You can also <a href=\"https://apps.mauvelabsinc.com/dailycumulus/account-deletion.html\">request deletion here</a>.",
   "sup_q_privacy": "Where are my entries stored?",
-  "sup_a_privacy": "On the free plan, your entries are stored only on your phone. You can save a backup file anytime in Profile › Settings › Your data. With Premium, they're also backed up to the cloud. For details, see our <a href=\"https://apps.mauvelabsinc.com/dailycumulus/privacy.html\">Privacy Policy</a>.",
+  "sup_a_privacy": "On the free plan, your entries are stored only on your phone. You can save a backup file anytime in Profile › Settings › Your data. With Premium, you can sign in and turn on cloud backup. For details, see our <a href=\"https://apps.mauvelabsinc.com/dailycumulus/privacy.html\">Privacy Policy</a>.",
   "sup_crisis": "DailyCumulus is a mood journal, not a medical or mental health service, and it can't respond in an emergency. If you're in immediate danger, call 911. To reach the 988 Suicide &amp; Crisis Lifeline, call or text 988 (free, 24/7). If you're outside the US, call your local emergency number.",
   "foot_support": "Support",
   "lang_menu_label": "Change language",
@@ -112,6 +112,60 @@
   "notes_title": "Release notes",
   "notes_lede": "What's changed in each update. iPhone and Android updates sometimes come out on different days.",
   "notes_entries": [
+    {
+      "version": "1.2.3",
+      "dates": "Android: Dec 21, 2026 · iPhone: Dec 23, 2026",
+      "items": [
+        "If your Premium payment hasn't gone through yet, you'll now see how to update your payment method instead of a message saying your subscription is ending or canceled.",
+        "Fixed a message that showed \"yearly plan\" to monthly subscribers.",
+        "On iPhone and iPad, fixed an issue that could make it look like you were signed out if the app opened in the background while your device was locked."
+      ]
+    },
+    {
+      "version": "1.2.2",
+      "dates": "Android: Dec 14, 2026 · iPhone: Dec 16, 2026",
+      "items": [
+        "If you tap \"Agree and continue\" before selecting the required items on the sign-in consent screen, you'll now see a reminder to select them.",
+        "On smaller screens, the buttons on the consent screen no longer get cut off.",
+        "Error reports and anonymous usage stats now include less information."
+      ]
+    },
+    {
+      "version": "1.2.1",
+      "dates": "Android: Dec 8, 2026 · iPhone: Dec 9, 2026",
+      "items": [
+        "This month's 3D flower and your yearly garden now open faster.",
+        "If they take a moment, you'll see a spinner while they load.",
+        "Butterflies in your garden overlap the flowers less often and flutter around more freely, taking a different path each time.",
+        "In the Night garden theme, only fireflies drift through your garden now, glowing softly.",
+        "The app is now a smaller download.",
+        "Mongle on the Play with Mongle screen has been redrawn to match their latest look."
+      ]
+    },
+    {
+      "version": "1.2.0",
+      "dates": "Android: Dec 8, 2026",
+      "items": [
+        "Home, Entries, Garden (formerly My Art), Stats, Profile, and Settings have a cleaner look.",
+        "This month's flower and your garden now bloom in 3D, plus a new Mongle's Garden widget.",
+        "Premium themes (Lilac dusk, Sage, Morning sky, Cherry blossom) have a softer new look.",
+        "Reminders have new wording and a Mongle picture.",
+        "If you're signed in, you can turn on Promotional emails in Settings.",
+        "Fixed a bug where the save confirmation didn't show if the app closed during an ad. Your entry was still saved."
+      ]
+    },
+    {
+      "version": "1.1.18",
+      "dates": "Android: Dec 1, 2026 · iPhone: Dec 2, 2026",
+      "items": [
+        "Starting Dec 14, the 7-day mood chart stays free and all other stats move to Premium.",
+        "During your free trial, a card on the Home screen shows the days left and one feature to try today.",
+        "After you start Premium, you go right back to the screen you were on.",
+        "The Premium screen now highlights the feature you tapped to get there.",
+        "From Dec 26, \"Your 2026 in Mood\" shows up on the Home screen ahead of \"A month ago today.\"",
+        "Mongle now pops up with a little message when you save an entry."
+      ]
+    },
     {
       "version": "1.1.17",
       "dates": "Android: Nov 26, 2026 · iPhone: Nov 26, 2026",
@@ -239,7 +293,7 @@
       "dates": "Android: Oct 29, 2026 · iPhone: Oct 29, 2026",
       "title": "Safer sign-in and more privacy",
       "items": [
-        "Signing in with Google, Kakao, or Naver now includes an extra security check.",
+        "Signing in now includes an extra security check.",
         "App lock now also hides whatever you have open, like an entry in progress. Anything you've typed stays put.",
         "When you delete an entry, its notes and photos are now fully cleared from the app on your phone.",
         "Temporary files from backups, PDFs, and photo downloads are now cleaned up automatically.",
@@ -297,6 +351,57 @@
   "news_tag_notice": "Announcement",
   "news_tag_update": "Update",
   "news_entries": [
+    {
+      "date": "2026-12-23",
+      "date_label": "Dec 23, 2026",
+      "tag": "update",
+      "title": "Version 1.2.3: clearer help when a Premium payment doesn't go through",
+      "href": "{b}notes/#v1.2.3"
+    },
+    {
+      "date": "2026-12-16",
+      "date_label": "Dec 16, 2026",
+      "tag": "update",
+      "title": "Version 1.2.2: fixes to the sign-in consent screen",
+      "href": "{b}notes/#v1.2.2"
+    },
+    {
+      "date": "2026-12-09",
+      "date_label": "Dec 9, 2026",
+      "tag": "update",
+      "title": "Version 1.2.1: your 3D flower and garden open faster",
+      "href": "{b}notes/#v1.2.1"
+    },
+    {
+      "date": "2026-12-08",
+      "date_label": "Dec 8, 2026",
+      "tag": "update",
+      "title": "Version 1.2.0: a fresh new look, a 3D flower and garden, and a new widget",
+      "href": "{b}notes/#v1.2.0"
+    },
+    {
+      "date": "2026-12-02",
+      "date_label": "Dec 2, 2026",
+      "tag": "update",
+      "title": "Version 1.1.18: a free trial card on Home and little messages from Mongle",
+      "href": "{b}notes/#v1.1.18"
+    },
+    {
+      "date": "2026-12-01",
+      "date_label": "Dec 1, 2026",
+      "tag": "notice",
+      "title": "Update to our Privacy Policy",
+      "href": "https://apps.mauvelabsinc.com/dailycumulus/privacy.html",
+      "sub": "Posted Dec 1, 2026 · Effective Dec 9, 2026 · Adds three event types to anonymous usage stats · Your entries and account info aren't included"
+    },
+    {
+      "date": "2026-11-30",
+      "date_label": "Nov 30, 2026",
+      "tag": "notice",
+      "title": "Terms of Service update: some stats become Premium-only starting December 14, 2026",
+      "href": "https://apps.mauvelabsinc.com/dailycumulus/terms.html",
+      "sub": "Posted Nov 30, 2026 · Effective Dec 14, 2026 · The 7-day mood chart and calendar stay free · Your entries aren't deleted or locked · The notice-period change takes effect Dec 30, 2026"
+    },
     {
       "date": "2026-11-10",
       "date_label": "Nov 10, 2026",
